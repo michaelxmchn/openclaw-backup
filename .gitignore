@@ -1,0 +1,27 @@
+# OpenClaw 敏感文件 - 请勿上传到 GitHub
+# 这些文件包含 API keys、tokens 等敏感信息
+
+# API Keys 和 Tokens
+*.json
+!openclaw-template.json
+
+# 凭据目录
+credentials/
+
+# 身份文件
+identity/
+
+# 工作空间中的敏感文件
+workspace/**/*.md
+!workspace/AGENTS.md
+!workspace/SOUL.md
+!workspace/USER.md
+
+# 本地配置
+*.local
+.env
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
